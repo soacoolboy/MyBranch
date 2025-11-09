@@ -10,11 +10,8 @@ namespace MyBranch
         private void btn_connect_Click(object sender, EventArgs e)
         {
             MessageBox.Show("Connecting to MyBranch...");
+            txt_msg.AppendText("Connected to MyBranch successfully!\n");
         }
 
-        private void btn_cancel_Click(object sender, EventArgs e)
-        {
-
-        }
     }
 }

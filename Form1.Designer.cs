@@ -29,12 +29,12 @@
         private void InitializeComponent()
         {
             btn_connect = new Button();
-            btn_cancel = new Button();
+            txt_msg = new TextBox();
             SuspendLayout();
             // 
             // btn_connect
             // 
-            btn_connect.Location = new Point(108, 173);
+            btn_connect.Location = new Point(202, 232);
             btn_connect.Name = "btn_connect";
             btn_connect.Size = new Size(76, 33);
             btn_connect.TabIndex = 0;
@@ -42,31 +42,30 @@
             btn_connect.UseVisualStyleBackColor = true;
             btn_connect.Click += btn_connect_Click;
             // 
-            // btn_cancel
+            // txt_msg
             // 
-            btn_cancel.Location = new Point(245, 173);
-            btn_cancel.Name = "btn_cancel";
-            btn_cancel.Size = new Size(76, 33);
-            btn_cancel.TabIndex = 1;
-            btn_cancel.Text = "断开";
-            btn_cancel.UseVisualStyleBackColor = true;
-            btn_cancel.Click += btn_cancel_Click;
+            txt_msg.Location = new Point(83, 51);
+            txt_msg.Multiline = true;
+            txt_msg.Name = "txt_msg";
+            txt_msg.Size = new Size(318, 150);
+            txt_msg.TabIndex = 1;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(492, 317);
-            Controls.Add(btn_cancel);
+            Controls.Add(txt_msg);
             Controls.Add(btn_connect);
             Name = "Form1";
             Text = "Form1";
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
         private Button btn_connect;
-        private Button btn_cancel;
+        private TextBox txt_msg;
     }
 }
